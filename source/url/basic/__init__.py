@@ -1,0 +1,1 @@
+"""Basic URL phishing detector."""

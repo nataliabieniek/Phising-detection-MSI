@@ -66,3 +66,7 @@ Wzór: F1 = 2·precision·recall / (precision + recall). Model „najlepszy" wyb
 | `seed` | Ziarno losowości (powtarzalność podziału). |
 
 Kod wspólny: `source/common/` (`config.py`, `data.py`, `splits.py`, `metrics.py`, `results.py`).
+
+## URL – cechy leksykalne + LGBM (`source/url/basic/train.py`)
+
+python -m source.url.basic.train
